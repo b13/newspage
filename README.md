@@ -93,3 +93,12 @@ news related data without having to enter formengine.
 
 - `tx_newspage_domain_model_category` should be replaced by `sys_category` as there is no real value from creating a new model for a problem that is already solved within TYPO3
 - make recent plugin more filterable (use added filters from list ?)
+
+## Credits
+
+Newspage is maintained by [b13 GmbH](https://b13.com/?utm_source=newspage&utm_medium=readme), Stuttgart, Germany.
+
+[Find more TYPO3 extensions we have developed](https://b13.com/typo3-extensions?utm_source=newspage&utm_medium=readme)
+that help us deliver value in client projects. As part of our work, we focus on
+testing and best practices to ensure long-term performance, reliability, and
+results in all our code.
