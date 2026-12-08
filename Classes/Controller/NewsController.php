@@ -67,7 +67,10 @@ class NewsController extends ActionController
         $uids = GeneralUtility::intExplode(',', $this->settings['news'] ?? '', true);
         $news = [];
         foreach ($uids as $uid) {
-            $news[] = $this->newsRepository->findByUid($uid);
+            $newsItem = $this->newsRepository->findByUid($uid);
+            if ($newsItem !== null) {
+                $news[] = $newsItem;
+            }
         }
         $this->view->assignMultiple([
             'news' => $news,
